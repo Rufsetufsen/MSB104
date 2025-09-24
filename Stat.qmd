@@ -1,0 +1,37 @@
+---
+title: "Stat1"
+format: html
+editor: visual
+---
+
+```{r}
+#| label: setup
+library(flextable)
+options(paged.print = FALSE,
+        dec = 3)
+```
+
+##Notation
+
+```{r}
+# Sample size
+n <- 5
+set.seed(94665)
+
+# Generate data
+data.frame(
+  i = 1:n,
+  x = sample(1:10, n, replace = FALSE) # draw integers
+) |> 
+  as_flextable()
+```
+
+##Summation
+
+```{r}
+data.frame(
+  i = 1:4,
+  x = c(7, 4, 10, 2)
+) |> 
+  as_flextable()
+```
