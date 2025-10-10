@@ -1,0 +1,22 @@
+---
+title: "Regression"
+format: html
+editor: visual
+---
+
+```{r}
+library(knitr)
+library(tidyverse)
+library(wooldridge)
+library(ggforce)
+library(latex2exp)
+library(parallel)
+library(broom)
+library(ggthemes)
+library(viridis)
+library(ggridges)
+library(ggpubr)
+library(flextable)
+library(broom)
+```
+
